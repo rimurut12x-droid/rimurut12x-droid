@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm 0xmaxzz 👋
 
-<!--
-**rimurut12x-droid/rimurut12x-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build small, working things on-chain and with AI agents, and I hunt for bugs in smart contracts.
 
-Here are some ideas to get you started:
+- 🔐 Smart contract security: Solidity, Foundry, invariant fuzzing
+- 🤖 AI agents and automation
+- ⛓️ EVM chains (X Layer, Base), stablecoin payments, DeFi
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [NoGas Pay](https://github.com/rimurut12x-droid/nogas-pay) | Send USDT0/USDC/USDG on X Layer from a wallet with 0 OKB. One EIP-3009 signature; the relayer pays gas, and an on-chain NAND-gate circuit on TapeOut enforces the limits. Live on mainnet. [Demo](https://nogas-pay.vercel.app) | Solidity, Foundry, TypeScript, React |
+
+## Hackathons & bounties
+
+_Coming soon._
+
+## Contact
+
+- X: [@0xmaxzz](https://x.com/0xmaxzz)
